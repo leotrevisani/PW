@@ -12,6 +12,7 @@ $membros = [
         'imagem' => 'https://media.gq.com/photos/620ed39b49b19af103baea31/4:3/w_1999,h_1499,c_limit/conan-gray-gq-march-2022-03.jpg',
         'favoritos' => [
             'Coisa preferida' => 'Conan Gray',
+            'Página oficial' => 'https://conangray.com',
             'Motivo' => 'Pois eu gosto muita da voz dele e das músicas, ele também tem uma personalidade muito parecida com a minha, então me identifico muito com ele.',
             'História' => 'Conan Lee Gray é um cantor, compositor e ex-YouTuber norte-americano nascido em 5 de dezembro de 1998, em Lemon Grove, na Califórnia, e criado em Georgetown, no Texas. Ele ficou conhecido por músicas de apelo emocional e letras ligadas a vivências juvenis e relacionamentos, com sucessos como "Idle Town", "Maniac" e "Heather".'
         ]
@@ -23,6 +24,7 @@ $membros = [
         'imagem' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXSvWQ8kytXAWyg3nso7MTxR6cPvHcrcV2vEBSudQF2w&s=10',
         'favoritos' => [
             'Coisa preferida' => 'Vasco da Gama',
+            'Página oficial' => 'https://vasco.com.br',
             'Motivo' => 'Comecei a torcer para o Vasco porque foi o clube que mais chamou minha atenção. Em 2015, comecei a acompanhar o time e, desde então, passei a gostar cada vez mais dele. O que mais me faz gostar do Vasco é a paixão da torcida, que continua apoiando o clube independentemente da situação. Afinal, apesar de o time muitas vezes não apresentar bons resultados e passar por momentos difíceis, a torcida nunca o abandona. Isso me faz ter ainda mais orgulho de ser vascaíno, pois mostra que torcer para o Vasco vai muito além de ganhar títulos ou vencer partidas. É um sentimento que permanece em qualquer situação.',
             'História' => 'O Club de Regatas Vasco da Gama foi fundado em 21 de agosto de 1898, no Rio de Janeiro, por um grupo de remadores portugueses. Inicialmente, o clube era voltado para o remo, mas, com o passar dos anos, começou a investir também no futebol, tornando-se um dos clubes mais tradicionais do Brasil.
 
@@ -42,6 +44,7 @@ Atualmente, o Vasco continua sendo um dos clubes mais tradicionais do futebol br
         'imagem' => 'https://images.squarespace-cdn.com/content/v1/606d159a953867291018f801/6cf9fc95-a97a-42dd-840b-e4a48e26637b/HK_header.jpg',
         'favoritos' => [
             'Coisa preferida' => 'Hollow Knight',
+            'Página oficial' => 'https://hollowknight.com',
             'Motivo' => 'Por ter sofrido muito kk, mas eu ganhei o jogo do nada em Março de 2023, e nunca parei jogar, mesmo sofrendo horrores com ele kk, até ser meu jogo favorito atualmente',
             'História' => 'Antes de o reino existir, a deusa da luz Radiância era adorada na região, mas foi esquecida quando o Rei Pálido chegou, deu inteligência aos insetos e fundou o próspero reino de Hallownest. Rancorosa, a divindade passou a invadir os sonhos dos habitantes, criando a Infecção: uma praga laranja que destruía a mente das criaturas e as tornava agressivas.
 Para conter uma ameaça que não podia ser morta, o Rei Pálido gerou milhares de filhos nas profundezas do Abismo, onde foram corrompidos pela escuridão do Vazio. O objetivo era criar um receptáculo totalmente oco, sem mente ou sentimentos, capaz de absorver e aprisionar a Radiância para sempre.
@@ -56,6 +59,7 @@ Anos depois, com Hallownest em ruínas, um dos irmãos descartados escapa do Abi
         'imagem' => 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToLVn0Iba9QVLI8sr9rUfOMrjZURUkloeFGYKFTHuy1g&s=10',
         'favoritos' => [
             'Coisa preferida' => 'Fórmula 1',
+            'Página oficial' => 'https://formula1.com',
             'Motivo' => 'eu gosto porque é divertido ver a velocidade e a engenharia por trás dos esportes',
             'História' => 'A Fórmula 1 começou oficialmente em 1950, com a primeira corrida em Silverstone, na Inglaterra. Naquela década inicial, os carros tinham motores dianteiros e quase nenhuma segurança, sendo a categoria dominada pelas fabricantes italianas e pelo piloto argentino Juan Manuel Fangio, que conquistou cinco títulos mundiais.
 
